@@ -1,32 +1,31 @@
-import java.util.Scanner;
+
 public class ZooManagement {
-    public static void main(String[] args){
-        /* Instruction 1
-    int nbrCages = 20;
-    String zooName = "my zoo";
-    System.out.println(zooName+" comporte"+nbrCages+" Cages");
-}*/
-        //Instruction 2  et 3
-        Scanner myObj = new Scanner(System.in);
-        String zooName;
-        int nbCages;
-        do {
-            System.out.println("Enter zooName");
-            zooName = myObj.nextLine();
+    public static void main(String[] args) {
+        /* Instruction 5
+        Animal lion =new Animal();
+        lion.age=5;
+        lion.family="Félidé";
+        lion.isMammal=true;
+        lion.name="lion";
+        Zoo myZoo=new Zoo();
+        myZoo.city="Tunis";
+        myZoo.name="Parc Animalier";
+        myZoo.nbrCages=20;*/
+        //Instruction 7
+        Animal lion1 =new Animal("Félidé","lion",5,true);
+        Animal lion2 =new Animal("Félidé","Chien",7,false);
+        Zoo myZoo1=new Zoo("Parc Animalier","Tunis",20);
+        Zoo myZoo2=new Zoo("Parc Animalier","Paris",50);
+        //myZoo1.displayZoo();
+        //myZoo2.displayZoo();
+        System.out.println(myZoo1) ;
+        System.out.println(myZoo1.toString()) ;
+        System.out.println(lion1.toString()) ;
 
-            if (zooName.isEmpty()) {
-                System.out.println("Erreur: le nom du zoo ne peut pas etre vide");
-            }
-        }while(zooName.isEmpty());
-        do{
-            System.out.println("Enter le nombre du cages ");
-            nbCages = myObj.nextInt();
-            if(nbCages<=0){
-                System.out.println("erreur:le nombre du cage doit etre positif");
-            }
-        }while(nbCages<=0);
 
-        System.out.println(zooName+" comporte "+nbCages+" cages");
+
+
+
 
     }}
 
